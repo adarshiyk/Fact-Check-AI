@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#321052">
+    <title>FactCheck AI | Smart Verification</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="app-layout">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-logo">✓</div>
+            <h2>FactCheck <span>AI</span></h2>
+        </div>
+
+        <nav class="side-nav">
+            <a href="#home" class="nav-link active" data-i18n="navHome">⌂ <span>Home</span></a>
+            <a href="#about" class="nav-link" data-i18n="navAbout">ⓘ <span>About</span></a>
+            <a href="#how" class="nav-link" data-i18n="navHow">⚙ <span>How It Works</span></a>
+            <a href="#history" class="nav-link" data-i18n="navHistory">◷ <span>History</span></a>
+        </nav>
+
+        <div class="sidebar-message">
+            <h3 data-i18n="stayInformed">Stay Informed</h3>
+            <p data-i18n="sidebarQuote">Verify. Don't Believe Blindly.</p>
+        </div>
+
+        <div class="sidebar-bottom">
+            <p data-i18n="sidebarBottom">Think Smart.<br>Stay Informed.</p>
+        </div>
+    </aside>
+
+    <main class="main-content" id="home">
+
+        <header class="topbar">
+            <div>
+                <p class="welcome" data-i18n="welcomeSmall">Good Evening!</p>
+                <h3><span data-i18n="welcomeTitle">Welcome to</span> <span>FactCheck AI</span></h3>
+            </div>
+
+            <div class="topbar-right">
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search..." data-i18n-placeholder="search">
+                </div>
+
+                <div class="language-control">
+                    <span class="language-icon">🌐</span>
+                    <select id="languageSelect" aria-label="Select language">
+                        <option value="en">English</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+                </div>
+
+                <div class="ai-logo" title="FactCheck AI">
+                    <span class="ai-logo-spark">✦</span>
+                    <span class="ai-logo-text">AI</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="hero-section">
+            <div class="hero-banner">
+                <p class="hero-small" data-i18n="heroSmall">Don't Believe Everything...</p>
+                <h1 data-i18n="heroTitle">Let <span>AI</span> Check It!</h1>
+                <p class="hero-description" data-i18n="heroDescription">
+                    Our AI analyzes claims, checks evidence, and helps you discover what's true.
+                </p>
+                <a href="#check" class="hero-button" data-i18n="heroButton">Start Checking →</a>
+
+                <div class="hero-art">
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="hero-shield">✓</div>
+                    <div class="hero-document">▤</div>
+                    <div class="hero-spark">✦</div>
+                </div>
+            </div>
+
+            <div class="school-card">
+                <div class="school-logo">
+                    <img src="https://media.licdn.com/dms/image/v2/D560BAQG1eEw2zgO2Jg/company-logo_200_200/company-logo_200_200/0/1684407203798/chapra_central_school___india_logo?e=2147483647&v=beta&t=YPnvzAR-h1-N0ZcsUmfvd2fmw0pIG9AmUMkGDjYSysc"
+                         alt="Chapra Central School Logo">
+                </div>
+                <h3>CHAPRA CENTRAL</h3>
+                <h3>SCHOOL</h3>
+                <span>EDUCATION • KNOWLEDGE • SUCCESS</span>
+            </div>
+        </section>
+
+        <section class="claim-section" id="check">
+            <div class="claim-heading">
+                <div class="heading-icon">⌕</div>
+                <h2 data-i18n="claimHeading">Enter Your Claim</h2>
+            </div>
+
+            <div class="claim-form">
+                <textarea id="claim" maxlength="5000"
+                    placeholder="Type your claim or use the microphone..."
+                    data-i18n-placeholder="claimPlaceholder"></textarea>
+
+                <button type="button" id="voiceBtn" class="voice-btn"
+                    title="Speak your claim" data-i18n="speakButton">🎙️ Speak</button>
+
+                <button type="button" id="checkBtn" data-i18n="checkButton">
+                    ✦ Check Now →
+                </button>
+            </div>
+
+            <p id="voiceStatus" class="voice-status" aria-live="polite"
+               data-i18n="voiceHint">
+                🎙️ Click Speak to enter your claim using voice.
+            </p>
+
+            <div class="examples">
+                <strong data-i18n="examplesTitle">⭐ Try these examples:</strong>
+                <button type="button" class="example-btn" data-en="The Earth is flat" data-hi="पृथ्वी चपटी है">The Earth is flat</button>
+                <button type="button" class="example-btn" data-en="The Moon is made of cheese" data-hi="चाँद चीज़ से बना है">The Moon is made of cheese</button>
+                <button type="button" class="example-btn" data-en="Minecraft is real" data-hi="Minecraft असली है">Minecraft is real</button>
+                <button type="button" class="example-btn" data-en="Water boils at 100°C" data-hi="पानी 100°C पर उबलता है">Water boils at 100°C</button>
+            </div>
+        </section>
+
+        <section class="dashboard">
+            <div class="dashboard-card result-card">
+                <div class="card-heading">
+                    <h2 data-i18n="analysisHeading">▥ Analysis Results</h2>
+                    <span class="ready-status" data-i18n="readyStatus">● AI Ready</span>
+                </div>
+
+                <div id="results">
+                    <div class="empty-state">
+                        <div class="empty-shield">✓</div>
+                        <div>
+                            <h3 data-i18n="emptyTitle">Your Truth Detector Awaits</h3>
+                            <p data-i18n="emptyDescription">Enter a claim above and let AI investigate it.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="listen-controls">
+                    <button type="button" id="listenBtn" class="listen-btn" hidden
+                        data-i18n="listenButton">🔊 Listen to Verdict</button>
+                    <button type="button" id="stopListenBtn" class="stop-listen-btn" hidden
+                        data-i18n="stopButton">⏹ Stop Speaking</button>
+                </div>
+            </div>
+
+            <div class="dashboard-card history-card" id="history">
+                <div class="card-heading">
+                    <h2 data-i18n="historyHeading">◷ Recent Checks</h2>
+                    <a href="#history" data-i18n="viewAll">View All →</a>
+                </div>
+                <div id="historyList">
+                    <p class="history-empty" data-i18n="historyEmpty">No recent checks yet.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="feature-section" id="about">
+            <div class="feature-item">
+                <div class="feature-icon">✦</div>
+                <div>
+                    <h3 data-i18n="featureOneTitle">AI Powered</h3>
+                    <p data-i18n="featureOneText">Advanced AI Analysis</p>
+                </div>
+            </div>
+
+            <div class="feature-item" id="how">
+                <div class="feature-icon">🛡</div>
+                <div>
+                    <h3 data-i18n="featureTwoTitle">Smart Verification</h3>
+                    <p data-i18n="featureTwoText">Trustworthy Results</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="feature-icon">🚀</div>
+                <div>
+                    <h3 data-i18n="featureThreeTitle">Stay Informed</h3>
+                    <p data-i18n="featureThreeText">Fight Misinformation</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-brand">FactCheck <span>AI</span></div>
+            <p data-i18n="footerQuote">Think Smart. Stay Informed.</p>
+            <p class="footer-developers">Developers: Awe-mane</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>
